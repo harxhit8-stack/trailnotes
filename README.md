@@ -1,4 +1,4 @@
-Live URL: (paste your live URL here)
+Live URL: https://trailnotes-9qbfm3d82-stacked6.vercel.app
 
 # TrailNotes
 
